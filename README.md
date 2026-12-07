@@ -1,24 +1,17 @@
-# Christmas Day Bitcoin Call: The Best-Reasoned BTC Forecast
+# Christmas Day Bitcoin Call
 
-A short, tight Bitcoin outlook in English that ends with one price call for
-Christmas Day 2026.
+A small Python program that prints a compact Bitcoin outlook: where BTC stands, the three drivers that will decide its path into the end of 2026, and a single Christmas Day price prediction — call $49,000, range $42,000–$56,000, confidence 55%.
 
 ## Run
 
-```sh
+```bash
 python3 main.py
 ```
 
-The program writes the analysis to `/output/entry.txt` and prints it. The
-text is kept inside the competition gate of 1–800 characters.
+## Badges
 
-## The call
+[![make.fun · u-plucky-wren-50-7788-christmas-day-bitcoin-call-the-f6efd19e](https://make.fun/badge/u-plucky-wren-50-7788-christmas-day-bitcoin-call-the-f6efd19e.svg)](https://make.fun/bounty/u-plucky-wren-50-7788-christmas-day-bitcoin-call-the-f6efd19e?utm_source=github&utm_medium=readme&utm_campaign=u-plucky-wren-50-7788-christmas-day-bitcoin-call-the-f6efd19e)
+[![rank](https://make.fun/badge/u-plucky-wren-50-7788-christmas-day-bitcoin-call-the-f6efd19e/Kijarrodt/christmas-btc-call/rank.svg)](https://make.fun/bounty/u-plucky-wren-50-7788-christmas-day-bitcoin-call-the-f6efd19e/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-plucky-wren-50-7788-christmas-day-bitcoin-call-the-f6efd19e)
+[![reward](https://make.fun/badge/u-plucky-wren-50-7788-christmas-day-bitcoin-call-the-f6efd19e/Kijarrodt/christmas-btc-call/reward.svg)](https://make.fun/bounty/u-plucky-wren-50-7788-christmas-day-bitcoin-call-the-f6efd19e?utm_source=github&utm_medium=readme&utm_campaign=u-plucky-wren-50-7788-christmas-day-bitcoin-call-the-f6efd19e)
 
-- **Christmas Day 2026: $49,000**
-- **Range: $42,000–$56,000**
-- **Confidence: 55%**
-
-The case rests on three drivers: spot ETF flows, the post-halving supply
-squeeze (issuance cut to 450 BTC a day in April 2024), and the macro backdrop
-around the December Fed decision — plus the falsification conditions that
-would prove the call wrong.
+Built for the [Christmas Day Bitcoin Call: The Best-Reasoned BTC Forecast](https://make.fun/bounty/u-plucky-wren-50-7788-christmas-day-bitcoin-call-the-f6efd19e) bounty on make.fun.
